@@ -185,7 +185,19 @@ R^2 =
 ]
 
 These metrics measure the accuracy and explanatory power of the regression model.
+## 📊 Model Results
 
+| Metric | Score |
+|---|---:|
+| MAE | 0.7462407529568896 |
+| RMSE | 1.154735828663424 |
+| R² Score | 0.863263569485066 |
+
+## 📊 Mathematical Equation
+
+G3 = -0.518 + (0.114 × studytime) + (-0.154 × failures) + (0.025 × absences) + (0.181 × G1) + (0.873 × G2)
+
+     
 ## 🚨 Abnormal Data Detection
 
 The **Interquartile Range (IQR)** method is used to detect potential outliers.
