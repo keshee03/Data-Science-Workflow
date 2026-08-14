@@ -266,7 +266,7 @@ Data-Science-Workflow/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/student-performance-data-science-workflow.git
+git clone https://github.com/keshee03/Data-Science-Workflow.git
 ```
 
 ### 2. Navigate to the project
@@ -286,7 +286,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn ucimlrepo
 Open:
 
 ```text
-Assignment_1.ipynb
+Data_Science_Workflow.ipynb
 ```
 
 in Jupyter Notebook, JupyterLab, Google Colab, or VS Code.
