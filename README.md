@@ -246,12 +246,19 @@ The regression model provides a mathematical representation of these relationshi
 
 ## 📁 Project Structure
 
+## 📁 Project Structure
+
 ```text
-student-performance-data-science-workflow/
+Data-Science-Workflow/
 │
-├── Assignment_1.ipynb
+├── Assignment 1.pdf
+├── Data_Science_Workflow.ipynb
 ├── README.md
-└── requirements.txt
+├── actual_vs_predicted.png
+├── correlation_heatmap.png
+├── g1_vs_g3.png
+├── g2_vs_g3.png
+└── student+performance.zip
 ```
 
 ## ▶️ How to Run
@@ -287,6 +294,23 @@ in Jupyter Notebook, JupyterLab, Google Colab, or VS Code.
 ## 📚 Dataset Source
 
 UCI Machine Learning Repository — Student Performance Dataset.
+
+## 🔎 Exploratory Data Analysis
+### Correlation Heatmap
+
+![Correlation Heatmap](correlation_heatmap.png)
+
+### G1 vs Final Grade
+
+![G1 vs G3](g1_vs_g3.png)
+
+### G2 vs Final Grade
+
+![G2 vs G3](g2_vs_g3.png)
+
+### Actual vs Predicted Grades
+
+![Actual vs Predicted](actual_vs_predicted.png)
 
 ## 👩‍💻 Author
 
