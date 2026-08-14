@@ -88,6 +88,21 @@ Potential duplicate records were also checked and removed where applicable.
 ## 🔎 Exploratory Data Analysis
 
 EDA was performed to investigate the relationship between student attributes and final academic performance.
+### Correlation Heatmap
+
+![Correlation Heatmap](correlation_heatmap.png)
+
+### G1 vs Final Grade
+
+![G1 vs G3](g1_vs_g3.png)
+
+### G2 vs Final Grade
+
+![G2 vs G3](g2_vs_g3.png)
+
+### Actual vs Predicted Grades
+
+![Actual vs Predicted](actual_vs_predicted.png)
 
 ### Visualizations
 
@@ -294,23 +309,6 @@ in Jupyter Notebook, JupyterLab, Google Colab, or VS Code.
 ## 📚 Dataset Source
 
 UCI Machine Learning Repository — Student Performance Dataset.
-
-## 🔎 Exploratory Data Analysis
-### Correlation Heatmap
-
-![Correlation Heatmap](correlation_heatmap.png)
-
-### G1 vs Final Grade
-
-![G1 vs G3](g1_vs_g3.png)
-
-### G2 vs Final Grade
-
-![G2 vs G3](g2_vs_g3.png)
-
-### Actual vs Predicted Grades
-
-![Actual vs Predicted](actual_vs_predicted.png)
 
 ## 👩‍💻 Author
 
